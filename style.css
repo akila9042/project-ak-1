@@ -1,0 +1,140 @@
+@import url("http://fonts.googleapis.com/css2?family=poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins",sans-serif;
+}
+
+
+body{
+
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url(data:image/webp;base64,UklGRi4EAABXRUJQVlA4ICIEAABQIgCdASpHAeoAPp1Oo04lpCMjICgAsBOJZ27g/5S68I4p7Wm//TnbU7kzyzf/91oYI7RsEapeAd3Pp/n+7vWAJ7Epl0EXFCvgtPFmV6+v9e3//giAR4C3tG4/7///UD/nVKD6ve3+rA+rv////ahkvmricDJgfmjw1TR35T/9J8oGr/cFModiF4MFSOiBkQ+VT8l8XKpdowzgyFooYrIZUDPL459+4dNi7BqAGCuVskfB6kEMyx9ci5p2iaI62x/G7tNMCCi7z1FT+Ac/UnxT2YTouXePfO+KfwT//z3kEBKa/vvGu9s3b///yO8CBNKn7wRRv7///Sf///f8u8+S4efhjlf1kKuX5EJdjiyUcZMcgcfW+oW9PnQAAP7MaTtZmj1Jff4W96vH4i/SkxK5l07hoA7WVKRlWhYbBWRfdmCQl/Pvs4bfz+M9XcjN/IRgBnkm8yfrv9WdtqvsRvjY9wirz9JFCNJCMLGddwv99JIhLcwYti6gYWSfy0oi22WfQ+CNqguqRxMJbbrvnQSMZWPBalYg2K91payBVwuBM9ruu6U96wPvC03cWcPR9lFOCdtukVYlTZCZYSSTTf8coUXVoIMVyeOtVrlMC2VjOdN7zlsFNhBx+srkNcx+AODx8QkXOrIKHZq8qNSpGT5xCEgNkcRQfErFW+/xxosP1yPTll9m8DLzBpBPnN6raU5DFBM2SMBJd2Ar7crgsoycqxLwHAUZgHSYBGKG2JZGjJyMU0p7UnMtd7b/DoJM0VwxfF2lVd33GNYaV+yppmJWR7JL/wKV80h+ovsScH/tRnvxSOwvbv8zC3mn3XUTC+fZ7+GuH5Mfld/LuEga9ISNtds6M3Ldsd4EOHeYNpfvEL4quRcPmK9KBiAFcxLuNiyq40ms4AOPrTC1Y44pLmah4AP8QFfFiYxyJ6eo8AGU/TSw4wR9TGS0iLqrzJ2UYPZS1Wsat2c4XKCNgCmJ0DWshRinU380+ERu3Sy9WcaznpfPOB40Lxfsf7tavfxUfZpi8urcYQ4+ARt+ttF4IrSNOnb1x1PvawTkf4ELMrPXM2VWr0DfpRRQ4VGr+FtvF15kradp9IhKUuv5eMcwXV/07u1YFAH8pNKpPDogQX/cgGIR0Ojnmyyuf2b9Nb8roR0/CzuhfkwOLfGe2EoyudaUYal5vpAhJ8+oE/YIiqtMrp7Hx5lu9vdc4zLkpdjwQEFTexzjBMmHGI6o8ZznzwBAma9H1aoa2bHeUJH/TVRmA2g15Afg+gUK5u7hP6D+eNgX+emDHGa0DApM0gZagBegBI+4YvrtspvGqdUZz78IzArXnTgCT1RsTlmK9puNmcEulVfcGMnDBX55hBbY1LBDjo6rRQBg8oPObGod248d7XzvzyLJiCUAekpYwyRh4yAAAA==)no-repeat;
+    background-size: cover;
+    background-position: center;  
+    
+}
+
+
+.wrapper{
+    margin-top:50%;
+    margin-left: 130%;
+    width: 100px;
+    background: aqua;
+    border: 2px solid rgba( 255,255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: #fff;
+    border-radius: 5px;
+    padding: 30px 40px;
+    text-align: center;
+}
+
+.wrapper h1 {
+    font-size: 26px;
+    text-align: center;
+    text-align: top;
+
+}
+
+.wrapper .input-box{
+    position: relative;
+    width: 50%;
+    height: 50px;
+    margin: 30px 0;
+    justify-content: center;
+    
+    
+}
+
+.input-box input{
+    width: 210%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: aqua;
+    border: 3px solid rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    font-size: 16px;
+    color: black
+    
+    
+}
+
+.input-box input::placeholder{
+    color: #fff;
+    margin-left: auto;
+}
+
+.input-box i {
+    position: absolute;
+    right: -150px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+
+
+}
+
+.wrapper .remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14.5px;
+    margin: -15px 0 15px;
+
+}
+
+.remember-forgot label input {
+    accent-color: #fff;
+    margin-left: 20px;
+    
+
+
+}
+
+.remember-forgot a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 50px;
+
+    
+
+}
+
+.remember-forgot a:hover {
+    text-decoration: underline;
+
+}
+
+.wrapper ,btn{
+    width: 100%;
+    height: 45px; 
+    border: none;
+    border-radius: 40px;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+    
+}
+
+.wrapper .register-link {
+    font-size: 14.5px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+.register-link p a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+.register-link  a :hover {
+    text-decoration: underline;
+}
